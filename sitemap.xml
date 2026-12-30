@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://YOUR-DOMAIN.example/index.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/services.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/urgent-care.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/primary-care.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/laboratory-testing.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/immunizations-vaccinations.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/iv-therapy.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/occupational-health.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/school-sports-physicals.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/orthopedic-pain-management.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/about.html</loc></url>
+  <url><loc>https://YOUR-DOMAIN.example/contact.html</loc></url>
+</urlset>
